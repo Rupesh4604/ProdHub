@@ -63,7 +63,7 @@ ProdHub uses the Google Gemini API for smart, context-aware planning:
 | **Calendar scheduler** | **AI goal breakdown** | **Chrome side panel** |
 | ![Scheduler](images/sheduler.png) | ![AI features](images/ai%20.png) | ![Chrome extension](images/chrome_extension.png) |
 
-> The live app signs you in with Google so each person's data stays private. These screenshots show it without signing in.
+> Want to look around first? Open the [live app](https://prodhub.rupeshmediboyina.dev) and choose **Try the demo**: no sign-up needed. Signing in with Google keeps each person's data private to them.
 
 ---
 
@@ -97,66 +97,9 @@ ProdHub is also available as a **Chrome side panel extension**, so you can acces
    - Click the ProdHub icon in your Chrome toolbar
    - The side panel will open. Sign in with Google to get started.
 
-### Publishing to the Chrome Web Store
+To publish your own copy, see [PUBLISHING.md](PUBLISHING.md).
 
-Follow these steps to publish your own instance of the extension:
-
-#### Step 1 — Prepare & Build
-
-```sh
-npm run build:extension
-```
-
-Then create a ZIP of the `build/` folder contents (**not** the folder itself — the `manifest.json` must be at the root of the ZIP):
-
-```sh
-# PowerShell (Windows)
-Compress-Archive -Path .\build\* -DestinationPath prodhub-extension.zip
-```
-
-```sh
-# macOS / Linux
-cd build && zip -r ../prodhub-extension.zip . && cd ..
-```
-
-> [!IMPORTANT]
-> Verify that `manifest.json` is at the **root** of the ZIP (not inside a subfolder). Chrome will reject the package otherwise.
-
-#### Step 2 — Create a Developer Account
-
-- Go to the [Chrome Developer Dashboard](https://chrome.google.com/webstore/devconsole/)
-- Sign in with your Google account
-- Pay the one-time **$5 developer registration fee** if this is your first extension
-
-#### Step 3 — Upload the Extension
-
-1. Click **"New Item"** in the dashboard
-2. Drag and drop `prodhub-extension.zip` into the upload area
-3. Wait for it to process — you will be taken to the listing editor
-
-#### Step 4 — Complete the Store Listing
-
-Fill in the following required fields:
-
-| Field | Suggested Value |
-|---|---|
-| **Name** | ProdHub – Productivity Side Panel |
-| **Short description** | All-in-one productivity: tasks, habits, goals & AI planner in your Chrome side panel. |
-| **Category** | Productivity |
-| **Language** | English |
-| **Screenshots** | At least 1 screenshot (1280×800 or 640×400 px) |
-| **Privacy Policy URL** | Link to your privacy policy (required if you handle user data) |
-
-> [!NOTE]
-> ProdHub uses Firebase Authentication and Firestore. In the **Privacy Practices** tab you must declare that your extension collects user authentication data (email, name) stored in Firebase.
-
-#### Step 5 — Submit for Review
-
-- Set visibility to **Public** (or **Unlisted** for testing)
-- Click **"Submit for Review"**
-- Review typically takes **a few hours to a few days**
-
-#### Extension Manifest Reference
+### Extension Manifest Reference
 
 The extension uses `manifest_version: 3` with the following key configuration:
 
@@ -330,10 +273,10 @@ This project is fully containerized, allowing you to run it in a consistent and 
 
 ## License
 
-This project is licensed under the MIT License. For details, refer to the LICENSE.md file. You can find terms & conditions and other privacy related details at [prodhub-info](https://github.com/Rupesh4604/prodhub-info/tree/main).
+This project is licensed under the MIT License. For details, see [LICENSE.txt](LICENSE.txt). See also the [Privacy Policy](https://prodhub.rupeshmediboyina.dev/privacy.html) and [Terms of Service](https://prodhub.rupeshmediboyina.dev/terms.html).
 
 ## Contact
 
 Created by: Rupesh Kumar Yadav Mediboyina, Email: rupesh32003@gmail.com
 
-LinkedIn: www.linkedin.com/in/mediboyina-rupesh-kumar-yadav-8b7a14205
+LinkedIn: [mediboyina-rupesh-kumar-yadav](https://www.linkedin.com/in/mediboyina-rupesh-kumar-yadav-8b7a14205/)
